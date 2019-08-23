@@ -1,3 +1,3 @@
 Welcome to the StoryScript wiki!
 
-[Known issues](Home)
+[Known issues](Known issues)
